@@ -1,5 +1,5 @@
 [project]
-name = "storm-mcp-server"
+name = "iflow-mcp_storm-mcp-server"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -10,3 +10,6 @@ dependencies = [
     "requests>=2.32.3",
     "uvicorn>=0.34.0",
 ]
+
+[project.scripts]
+storm-mcp-server = "storm_mcp_server.main:main"
